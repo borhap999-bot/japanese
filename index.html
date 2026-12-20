@@ -298,7 +298,7 @@ body.b main{padding-top:1px}
 .choice::before{content:attr(data-number);position:absolute;left:0;top:0;color:#b44824;font-family:system-ui,sans-serif;font-size:.94em;line-height:1.57}
 </style></head><body class="b"><main><header id="appHeader"><div class="navPair" id="resultNav" hidden><button id="homeBtn" type="button" aria-label="홈" title="홈"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 11 12 2l10 9M5 9v12h5v-7h4v7h5V9"/></svg></button><button type="button" id="resultPrev" aria-label="뒤로 가기" title="뒤로 가기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 5l-7 7 7 7M3 12h17"/></svg></button></div><span class="brand"><i>ก</i> 태국어 공부</span></header><section id="home"><div class="hero"><h1>학습 주제 선택</h1><div class="info">8개 주제　·　123문제</div>
 <svg class="stack" viewBox="0 0 120 94"><g transform="rotate(-16 52 50)"><rect x="22" y="12" width="55" height="70" rx="10" fill="#a8c7ff"/><path d="M31 26h29M31 34h19" stroke="white" stroke-width="4" stroke-linecap="round"/></g><g transform="rotate(12 75 50)"><rect x="45" y="17" width="55" height="70" rx="10" fill="#315be4"/><text x="72" y="63" text-anchor="middle" fill="white" font-size="32" font-weight="bold">ก</text></g><path fill="#ffae24" d="M103 0q1 12 13 13-12 1-13 13-1-12-13-13Q102 12 103 0M10 62q1 8 9 9-8 1-9 9-1-8-9-9 8-1 9-9"/></svg>
-<svg class="rabbit" viewBox="0 0 130 115"><g stroke="#563732" stroke-width="2.7" fill="#fffefa"><path d="M34 45C4 -3 41 -13 51 33Q61 30 71 33C84 -17 116 0 88 44C128 87 88 96 66 96S-3 89 34 45Z"/><path d="M42 36l-7-16m46 16 7-16" stroke="#ffbbaa" stroke-width="6" stroke-linecap="round"/><path d="M55 68q4 6 7 0 4 6 7 0" fill="none"/><path d="M19 80Q42 78 62 88Q85 77 105 80L102 115H22Z" fill="#68b7ac"/><path d="M62 89v26"/><ellipse cx="20" cy="96" rx="9" ry="8"/><ellipse cx="104" cy="96" rx="9" ry="8"/></g><path stroke="#432d29" stroke-width="6" stroke-linecap="round" d="M44 58v3m36-3v3"/><path stroke="#ffaf99" stroke-width="7" stroke-linecap="round" d="M31 68h7m47 0h7"/><path fill="#ef8532" d="M112 22q1 12 13 13-12 1-13 13-1-12-13-13Q111 34 112 22M12 38l3 7 7 3-7 3-3 7-3-7-7-3 7-3Z"/></svg></div><div class="mode-picker" role="group" aria-label="학습 모드 선택"><button id="memoryMode" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M3 5Q8 3 12 6Q16 3 21 5V20Q16 18 12 21Q8 18 3 20ZM12 6V21"/></svg>암기 모드</button><button id="speechMode" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M9 5a3 3 0 0 1 6 0v7a3 3 0 0 1-6 0ZM5 11a7 7 0 0 0 14 0M12 18v4M9 22h6"/></svg>말하기 모드</button></div><div id="permissionNotice" class="notice" role="status" aria-live="polite" hidden></div><p id="homeHint">그림과 한국어 뜻을 보고 태국어를 떠올려 보세요.</p><div id="menu" class="menu"></div><div id="homePermissionHelp" class="permission-help" hidden><button id="homeSettings" class="secondary full">⚙️ 마이크 설정</button><div id="homePermissionPanel" class="permission-panel" hidden><strong>마이크 사용 허용</strong><p class="local-warning" hidden>파일로 열면 마이크 사용이 제한될 수 있습니다. Chrome이나 Safari에서 HTTPS 주소로 열어 주세요.</p><div class="steps"><p><b>Android / Samsung Galaxy</b></p><ol><li>휴대전화 설정 → 앱 → Chrome 또는 삼성 인터넷 → 권한 → 마이크 → 앱 사용 중에만 허용</li><li>Chrome ⋮ → 설정 → 사이트 설정 → 마이크 → 사이트의 마이크 사용 요청 허용</li></ol><p><b>iPhone</b> 설정 → 앱 → Safari → 마이크 → 묻기 또는 허용</p></div><a href="https://support.google.com/chrome/answer/2693767?hl=th" target="_blank" rel="noopener noreferrer">Chrome 마이크 설정 방법</a><button id="homeRequest" class="primary full">🎙️ 마이크 권한 다시 요청</button><button id="homeClose" class="ghost full">안내 닫기</button></div></div><footer id="version">태국어 공부 v12</footer></section><section id="quiz" hidden><div id="practiceHeader" hidden><div class="navPair"><button id="practiceBack" type="button" aria-label="홈" title="홈"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 11 12 2l10 9M5 9v12h5v-7h4v7h5V9"/></svg></button><button type="button" id="quizPrev" aria-label="뒤로 가기" title="뒤로 가기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 5l-7 7 7 7M3 12h17"/></svg></button></div><strong id="speechTitle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M9 5a3 3 0 0 1 6 0v7a3 3 0 0 1-6 0ZM5 11a7 7 0 0 0 14 0M12 18v4M9 22h6"/></svg> 말하기 모드</strong><strong id="memoryTitle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M3 5Q8 3 12 6Q16 3 21 5V20Q16 18 12 21Q8 18 3 20ZM12 6V21"/></svg> 암기 모드</strong><svg class="rabbit" viewBox="0 0 130 115"><g stroke="#563732" stroke-width="2.7" fill="#fffefa"><path d="M34 45C4 -3 41 -13 51 33Q61 30 71 33C84 -17 116 0 88 44C128 87 88 96 66 96S-3 89 34 45Z"/><path d="M42 36l-7-16m46 16 7-16" stroke="#ffbbaa" stroke-width="6" stroke-linecap="round"/><path d="M55 68q4 6 7 0 4 6 7 0" fill="none"/><path d="M19 80Q42 78 62 88Q85 77 105 80L102 115H22Z" fill="#68b7ac"/><path d="M62 89v26"/><ellipse cx="20" cy="96" rx="9" ry="8"/><ellipse cx="104" cy="96" rx="9" ry="8"/></g><path stroke="#432d29" stroke-width="6" stroke-linecap="round" d="M44 58v3m36-3v3"/><path stroke="#ffaf99" stroke-width="7" stroke-linecap="round" d="M31 68h7m47 0h7"/><path fill="#ef8532" d="M112 22q1 12 13 13-12 1-13 13-1-12-13-13Q111 34 112 22M12 38l3 7 7 3-7 3-3 7-3-7-7-3 7-3Z"/></svg></div><div class="meta"><span id="deckName"></span><span id="position"></span></div><div class="sr"><span id="round"></span> <span id="missCount"></span></div><progress id="progress" aria-label="진행률"></progress><div class="panel"><img id="photo" class="photo" alt="단어 그림"><div id="thai" class="thai" lang="ko"></div><div id="answer" hidden class="answer" lang="th" aria-live="polite"></div><div id="transcript" hidden><strong id="heard" lang="th" aria-live="polite"></strong></div></div><div id="controlGrid"><button id="reveal" class="primary full">정답 확인</button><div id="speechBox" class="speech-box" hidden><div id="tries" hidden role="img"><i></i><i></i><i></i></div><button id="mic" class="primary full"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M9 5a3 3 0 0 1 6 0v7a3 3 0 0 1-6 0ZM5 11a7 7 0 0 0 14 0M12 18v4M9 22h6"/></svg><span id="micText">말하기</span></button><button id="stopMic" class="ghost full" hidden>듣기 중지</button><button id="skipSpeech" class="unknown full skip">정답 보고 말하기</button></div><div id="answerArea" hidden><div class="audioRow">
+<svg class="rabbit" viewBox="0 0 130 115"><g stroke="#563732" stroke-width="2.7" fill="#fffefa"><path d="M34 45C4 -3 41 -13 51 33Q61 30 71 33C84 -17 116 0 88 44C128 87 88 96 66 96S-3 89 34 45Z"/><path d="M42 36l-7-16m46 16 7-16" stroke="#ffbbaa" stroke-width="6" stroke-linecap="round"/><path d="M55 68q4 6 7 0 4 6 7 0" fill="none"/><path d="M19 80Q42 78 62 88Q85 77 105 80L102 115H22Z" fill="#68b7ac"/><path d="M62 89v26"/><ellipse cx="20" cy="96" rx="9" ry="8"/><ellipse cx="104" cy="96" rx="9" ry="8"/></g><path stroke="#432d29" stroke-width="6" stroke-linecap="round" d="M44 58v3m36-3v3"/><path stroke="#ffaf99" stroke-width="7" stroke-linecap="round" d="M31 68h7m47 0h7"/><path fill="#ef8532" d="M112 22q1 12 13 13-12 1-13 13-1-12-13-13Q111 34 112 22M12 38l3 7 7 3-7 3-3 7-3-7-7-3 7-3Z"/></svg></div><div class="mode-picker" role="group" aria-label="학습 모드 선택"><button id="memoryMode" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M3 5Q8 3 12 6Q16 3 21 5V20Q16 18 12 21Q8 18 3 20ZM12 6V21"/></svg>암기 모드</button><button id="speechMode" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M9 5a3 3 0 0 1 6 0v7a3 3 0 0 1-6 0ZM5 11a7 7 0 0 0 14 0M12 18v4M9 22h6"/></svg>말하기 모드</button></div><div id="permissionNotice" class="notice" role="status" aria-live="polite" hidden></div><p id="homeHint">그림과 한국어 뜻을 보고 태국어를 떠올려 보세요.</p><div id="menu" class="menu"></div><div id="homePermissionHelp" class="permission-help" hidden><button id="homeSettings" class="secondary full">⚙️ 마이크 설정</button><div id="homePermissionPanel" class="permission-panel" hidden><strong>마이크 사용 허용</strong><p class="local-warning" hidden>파일로 열면 마이크 사용이 제한될 수 있습니다. Chrome이나 Safari에서 HTTPS 주소로 열어 주세요.</p><div class="steps"><p><b>Android / Samsung Galaxy</b></p><ol><li>휴대전화 설정 → 앱 → Chrome 또는 삼성 인터넷 → 권한 → 마이크 → 앱 사용 중에만 허용</li><li>Chrome ⋮ → 설정 → 사이트 설정 → 마이크 → 사이트의 마이크 사용 요청 허용</li></ol><p><b>iPhone</b> 설정 → 앱 → Safari → 마이크 → 묻기 또는 허용</p></div><a href="https://support.google.com/chrome/answer/2693767?hl=th" target="_blank" rel="noopener noreferrer">Chrome 마이크 설정 방법</a><button id="homeRequest" class="primary full">🎙️ 마이크 권한 다시 요청</button><button id="homeClose" class="ghost full">안내 닫기</button></div></div><footer id="version">태국어 공부 v14</footer></section><section id="quiz" hidden><div id="practiceHeader" hidden><div class="navPair"><button id="practiceBack" type="button" aria-label="홈" title="홈"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 11 12 2l10 9M5 9v12h5v-7h4v7h5V9"/></svg></button><button type="button" id="quizPrev" aria-label="뒤로 가기" title="뒤로 가기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 5l-7 7 7 7M3 12h17"/></svg></button></div><strong id="speechTitle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M9 5a3 3 0 0 1 6 0v7a3 3 0 0 1-6 0ZM5 11a7 7 0 0 0 14 0M12 18v4M9 22h6"/></svg> 말하기 모드</strong><strong id="memoryTitle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M3 5Q8 3 12 6Q16 3 21 5V20Q16 18 12 21Q8 18 3 20ZM12 6V21"/></svg> 암기 모드</strong><svg class="rabbit" viewBox="0 0 130 115"><g stroke="#563732" stroke-width="2.7" fill="#fffefa"><path d="M34 45C4 -3 41 -13 51 33Q61 30 71 33C84 -17 116 0 88 44C128 87 88 96 66 96S-3 89 34 45Z"/><path d="M42 36l-7-16m46 16 7-16" stroke="#ffbbaa" stroke-width="6" stroke-linecap="round"/><path d="M55 68q4 6 7 0 4 6 7 0" fill="none"/><path d="M19 80Q42 78 62 88Q85 77 105 80L102 115H22Z" fill="#68b7ac"/><path d="M62 89v26"/><ellipse cx="20" cy="96" rx="9" ry="8"/><ellipse cx="104" cy="96" rx="9" ry="8"/></g><path stroke="#432d29" stroke-width="6" stroke-linecap="round" d="M44 58v3m36-3v3"/><path stroke="#ffaf99" stroke-width="7" stroke-linecap="round" d="M31 68h7m47 0h7"/><path fill="#ef8532" d="M112 22q1 12 13 13-12 1-13 13-1-12-13-13Q111 34 112 22M12 38l3 7 7 3-7 3-3 7-3-7-7-3 7-3Z"/></svg></div><div class="meta"><span id="deckName"></span><span id="position"></span></div><div class="sr"><span id="round"></span> <span id="missCount"></span></div><progress id="progress" aria-label="진행률"></progress><div class="panel"><img id="photo" class="photo" alt="단어 그림"><div id="thai" class="thai" lang="ko"></div><div id="answer" hidden class="answer" lang="th" aria-live="polite"></div><div id="transcript" hidden><strong id="heard" lang="th" aria-live="polite"></strong></div></div><div id="controlGrid"><button id="reveal" class="primary full">정답 확인</button><div id="speechBox" class="speech-box" hidden><div id="tries" hidden role="img"><i></i><i></i><i></i></div><button id="mic" class="primary full"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><path d="M9 5a3 3 0 0 1 6 0v7a3 3 0 0 1-6 0ZM5 11a7 7 0 0 0 14 0M12 18v4M9 22h6"/></svg><span id="micText">말하기</span></button><button id="stopMic" class="ghost full" hidden>듣기 중지</button><button id="skipSpeech" class="unknown full skip">정답 보고 말하기</button></div><div id="answerArea" hidden><div class="audioRow">
 <button type="button" id="listen" class="secondary full"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10a8.25 8.25 0 1 0-2 8M20 4v6h-6"/></svg> 다시 듣기</button>
 <button type="button" id="autoVoice" aria-label="자동 발음 재생" aria-pressed="true">
 <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -419,11 +419,32 @@ function syncTries(){
  $('micText').textContent=revealed?'정답 보고 말하기':failures?'다시 말하기':'말하기';
 }
 function updateMissCount(){$('missCount').textContent='모르는 단어 '+miss.length;}
-let thaiClip=null;
+const tailMs=new Map([['รู้',900],['ไม่รู้',1300],['คุย',1000],['ให้',950],['หนัก',950]]);
+function tailLimit(word){
+ if(!tailMs.has(word))return 0;
+ try{
+  const value=localStorage.getItem('thaiEnd13:'+word);
+  if(value==='0'||(Number.isInteger(+value)&&+value>=400&&+value<=3000))return +value;
+ }catch{}
+ return tailMs.get(word);
+}
+let thaiClip=null,tailFrame=0;
+function watchTail(clip,limit){
+ if(!limit||thaiClip!==clip)return;
+ cancelAnimationFrame(tailFrame);
+ function check(){
+  if(thaiClip!==clip)return;
+  const left=limit-clip.currentTime*1000;
+  if(left<=0){clearAudioTimers();stopThaiClip();return}
+  if(left<45)try{clip.volume=Math.max(0,left/45)}catch{}
+  tailFrame=requestAnimationFrame(check);
+ }
+ check();
+}
 function stopThaiClip(){
  const clip=thaiClip;
  if(!clip)return;
- thaiClip=null;
+ thaiClip=null;cancelAnimationFrame(tailFrame);
  clip.onplaying=clip.onerror=clip.onended=null;
  clip.pause();clip.removeAttribute('src');clip.load();
 }
@@ -431,8 +452,8 @@ function speak(automatic=false,attempt=0){
  if((automatic&&!autoVoice)||!revealed||$('quiz').hidden)return;
  const card=queue[index],clipGen=screenGeneration;
  const shortRu=card.th==='รู้'||card.th==='ไม่รู้';
- if((shortRu||card.th==='คุย')&&(thaiClip||utterance)&&
-    (thaiClip?.currentTime>0&&!thaiClip.ended||window.speechSynthesis?.speaking))return;
+ const limit=tailLimit(card.th);
+ if(tailMs.has(card.th)&&(thaiClip||utterance?.text===card.th)&&attempt===0)return;
  stopAudio();audioSession('playback');let notice=$('audioNotice');notice.hidden=true;
  const fail=()=>{notice.textContent='소리를 재생할 수 없습니다. 다시 듣기를 누르고 태국어 음성 설정을 확인해 주세요.';notice.hidden=false;};
  if(shortRu&&attempt===0&&navigator.onLine!==false&&typeof Audio==='function'){
@@ -443,7 +464,7 @@ function speak(automatic=false,attempt=0){
    clearAudioTimers();stopThaiClip();
    if(clipGen===screenGeneration&&queue[index]===card)speak(automatic,1);
   }
-  clip.onplaying=()=>{if(thaiClip===clip){playing=true;clearAudioTimers()}};
+  clip.onplaying=()=>{if(thaiClip===clip){playing=true;clearAudioTimers();watchTail(clip,limit)}};
   clip.onended=()=>{if(thaiClip===clip){clearAudioTimers();stopThaiClip()}};
   clip.onerror=()=>{if(playing)clip.onended();else fallback()};
   audioWatch=setTimeout(fallback,3000);
@@ -454,17 +475,32 @@ function speak(automatic=false,attempt=0){
   return;
  }
  if(!('speechSynthesis' in window)||!('SpeechSynthesisUtterance' in window)){notice.textContent='이 기기는 음성 읽기를 지원하지 않습니다.';notice.hidden=false;return;}
- let text=queue[index].th.replace(/[-/]/g,', ').replace(/[()]/g,' '), gen=screenGeneration;
+ const parts=card.th.split('/').map(t=>t.trim().replace(/-/g,', ').replace(/[()]/g,' '));
+ const gen=screenGeneration;
+ function readPart(part,retry){
+ const text=parts[part];
  let u=new SpeechSynthesisUtterance(text);u.lang='th-TH';u.rate=.78;u.volume=1;
  let voices=speechSynthesis.getVoices();let voice=voices.find(v=>v.lang.toLowerCase().replace('_','-')==='th-th')||voices.find(v=>v.lang.toLowerCase().startsWith('th'));
  if(voice)u.voice=voice;
  // If voices are still loading, let the system resolve th-TH rather than returning early.
  utterance=u;let started=false;
- function failed(error){if(utterance!==u||gen!==screenGeneration)return;clearAudioTimers();if(!shortRu&&automatic===true&&attempt===0&&!started&&error!=='not-allowed'&&error!=='language-unavailable'&&error!=='voice-unavailable'){utterance=null;try{speechSynthesis.cancel();}catch(e){}audioTimer=setTimeout(()=>{if(gen===screenGeneration&&revealed)speak(true,1);},650);}else{utterance=null;try{speechSynthesis.cancel();}catch(e){}fail();}}
- u.onstart=()=>{if(utterance===u){started=true;clearTimeout(audioWatch);audioWatch=null;notice.hidden=true;}};
- u.onend=()=>{if(utterance===u){clearAudioTimers();utterance=null;notice.hidden=true;}};
+ function failed(error){if(utterance!==u||gen!==screenGeneration)return;clearAudioTimers();if(!shortRu&&automatic===true&&retry===0&&!started&&error!=='not-allowed'&&error!=='language-unavailable'&&error!=='voice-unavailable'){utterance=null;try{speechSynthesis.cancel();}catch(e){}audioTimer=setTimeout(()=>{if(gen===screenGeneration&&revealed&&autoVoice&&queue[index]===card)readPart(part,1);},650);}else{utterance=null;try{speechSynthesis.cancel();}catch(e){}fail();}}
+ u.onstart=()=>{if(utterance===u){started=true;clearTimeout(audioWatch);
+ audioWatch=limit?setTimeout(()=>{if(utterance===u&&gen===screenGeneration)stopAudio()},limit):null;notice.hidden=true;}};
+ u.onend=()=>{
+  if(utterance!==u)return;
+  clearAudioTimers();utterance=null;notice.hidden=true;
+  if(part+1<parts.length){
+   audioTimer=setTimeout(()=>{
+    audioTimer=null;
+    if(gen===screenGeneration&&queue[index]===card&&revealed&&!$('quiz').hidden&&(!automatic||autoVoice))readPart(part+1,0);
+   },400);
+  }
+ };
  u.onerror=e=>failed(e.error);
  try{speechSynthesis.resume();audioWatch=setTimeout(()=>failed('timeout'),2500);speechSynthesis.speak(u);}catch(e){failed('exception');}
+ }
+ readPart(0,attempt);
 }
 function prepareSolution(value){
  const el=$('answer');
@@ -557,7 +593,26 @@ function finish(){stopAudio();screen('result');const total=deck.cards.length, le
 function retry(){if(!miss.length)return;savePage();queue=shuffle(miss);miss=[];index=0;round++;screen('quiz');render();enter('quiz')}
 function goHome(){if(page==='home')return;savePage();stopRecognition();stopAudio();revealed=false;screen('home');enter('home')}
 for(let d of DECKS){let b=document.createElement('button');b.className='deck';let em=document.createElement('span');em.className='emoji';let j=DECKS.indexOf(d);em.innerHTML=["<svg viewBox=\"0 0 32 32\" fill=\"currentColor\" aria-hidden=\"true\" style=\"width:32px;height:32px\"><circle fill=\"currentColor\" cx=\"21.8\" cy=\"4.6\" r=\"3.35\"/><g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path stroke-width=\"1.7\" d=\"M6 13L11 8H18L23 14L29 11\"/><path stroke-width=\"3.3\" d=\"M17.5 9.6L12.7 17.2\"/><path stroke-width=\"2.15\" d=\"M13 17L8.8 23H2.8M13 17L21 20L18.3 29\"/></g></svg>", "<svg viewBox=\"0 0 32 32\" fill=\"currentColor\" aria-hidden=\"true\" style=\"width:32px;height:32px\"><circle fill=\"currentColor\" cx=\"21.8\" cy=\"4.6\" r=\"3.35\"/><g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path stroke-width=\"1.7\" d=\"M6 13L11 8H18L23 14L29 11\"/><path stroke-width=\"3.3\" d=\"M17.5 9.6L12.7 17.2\"/><path stroke-width=\"2.15\" d=\"M13 17L8.8 23H2.8M13 17L21 20L18.3 29\"/></g></svg>", "<svg viewBox=\"0 0 32 32\" fill=\"currentColor\" aria-hidden=\"true\" style=\"width:32px;height:32px\"><circle fill=\"currentColor\" cx=\"21.8\" cy=\"4.6\" r=\"3.35\"/><g fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path stroke-width=\"1.7\" d=\"M6 13L11 8H18L23 14L29 11\"/><path stroke-width=\"3.3\" d=\"M17.5 9.6L12.7 17.2\"/><path stroke-width=\"2.15\" d=\"M13 17L8.8 23H2.8M13 17L21 20L18.3 29\"/></g></svg>", "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M12 3Q13 11 21 12Q13 13 12 21Q11 13 3 12Q11 11 12 3ZM19 2v5m-2.5-2.5h5\"/></svg>", "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M12 3Q13 11 21 12Q13 13 12 21Q11 13 3 12Q11 11 12 3ZM19 2v5m-2.5-2.5h5\"/></svg>", "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M12 3Q13 11 21 12Q13 13 12 21Q11 13 3 12Q11 11 12 3ZM19 2v5m-2.5-2.5h5\"/></svg>", "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M5 13a5 5 0 1 1 9-4M8 2V1M2 5l1 1M1 11h2M14 4l1-1M8 20a3 3 0 1 1 1-6 5 5 0 0 1 10 0 3 3 0 1 1 0 6Z\"/></svg>", "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.9\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path d=\"M12 22S4 14 4 9a8 8 0 1 1 16 0Q20 14 12 22ZM12 6a3 3 0 1 0 .1 0\"/></svg>"][j];let k=[0,0,0,1,1,1,2,3][j];b.style.setProperty('--t',['#deebff','#eee5ff','#ffebcb','#d5f3e8'][k]);b.style.setProperty('--c',['#285cbb','#7541b9','#ac5a0b','#117963'][k]);let label=document.createElement('span'),title=document.createElement('strong'),count=document.createElement('small');title.textContent=j<3?'동사':j<6?'형용사':d.name;if(j<6){let level=document.createElement('span');level.className='level';level.textContent=['기본','Level 1','Level 2'][j%3];title.append(level)}count.textContent=d.cards.length+'문제';label.append(title,count);b.append(em,label);b.onclick=()=>{start(d);if(mode==='speech')primeAudio();};$('menu').append(b)}
-$('quizPrev').onclick=$('resultPrev').onclick=previous;$('practiceBack').onclick=goHome;$('homeBtn').onclick=goHome;$('back').onclick=goHome;$('reveal').onclick=()=>reveal();$('listen').onclick=()=>{if(recognition){stopRecognition();$('micText').textContent='정답 보고 말하기';speechStatus('')}speak(false)};$('known').onclick=()=>mark(true);$('unknown').onclick=()=>mark(false);$('retry').onclick=retry;$('restart').onclick=()=>start(deck);
+$('quizPrev').onclick=$('resultPrev').onclick=previous;$('practiceBack').onclick=goHome;$('homeBtn').onclick=goHome;$('back').onclick=goHome;$('reveal').onclick=()=>reveal();let holdEnd=0,ignoreEndClick=false;
+const replayButton=$('listen');
+replayButton.addEventListener('contextmenu',e=>{if(tailMs.has(queue[index]?.th))e.preventDefault()});
+replayButton.addEventListener('pointerdown',()=>{
+ clearTimeout(holdEnd);ignoreEndClick=false;
+ const card=queue[index];
+ if(!revealed||!tailMs.has(card?.th))return;
+ holdEnd=setTimeout(()=>{
+  if(queue[index]!==card||!revealed||$('quiz').hidden)return;
+  ignoreEndClick=true;stopAudio();
+  const value=prompt(card.ko+' 발음 길이 (밀리초)\n끝이 잘리면 50씩 늘리고, 잡음이 남으면 50씩 줄여 주세요.\n400~3000 입력 · 0은 끝까지 재생',String(tailLimit(card.th)));
+  if(value===null)return;
+  if(!/^\d+$/.test(value.trim())||(+value!==0&&(+value<400||+value>3000))){alert('0 또는 400~3000 사이의 숫자를 입력해 주세요.');return}
+  tailMs.set(card.th,+value);
+  try{localStorage.setItem('thaiEnd13:'+card.th,String(+value))}catch{}
+  if(!recognition&&queue[index]===card)speak(false);
+ },750);
+});
+for(const evt of ['pointerup','pointercancel','pointerleave'])replayButton.addEventListener(evt,()=>clearTimeout(holdEnd));
+$('listen').onclick=()=>{if(ignoreEndClick){ignoreEndClick=false;return}if(recognition){stopRecognition();$('micText').textContent='정답 보고 말하기';speechStatus('')}speak(false)};$('known').onclick=()=>mark(true);$('unknown').onclick=()=>mark(false);$('retry').onclick=retry;$('restart').onclick=()=>start(deck);
 if('speechSynthesis' in window){speechSynthesis.getVoices();speechSynthesis.addEventListener?.('voiceschanged',()=>speechSynthesis.getVoices())}
 
 function setMode(value){mode=value;showPermissionNotice('');hideSettings('home');$('memoryMode').setAttribute('aria-pressed',String(mode==='memory'));$('speechMode').setAttribute('aria-pressed',String(mode==='speech'));$('homeHint').textContent=mode==='memory'?'그림과 한국어 뜻을 보고 태국어를 떠올려 보세요.':'그림과 한국어 뜻을 보고 태국어로 말해 보세요.';}
