@@ -260,57 +260,20 @@ body.b{max-width:var(--study-width);margin-inline:auto}
  margin-bottom:1px
 }
 
-/* Keep the V34 gutters, action sizes and portrait photo width in both views.
-   Additional viewport height belongs to the photo track. */
-:where(html:not([data-fit~="q20"])) .learnJa #quiz.speaking .panel #photo.photo,
-:where(html:not([data-fit~="q20"])) .learnJa #quiz:not(.speaking) .panel #photo.photo{
- display:block;width:auto;max-width:100%;max-height:100%;height:auto;
- object-fit:contain;place-self:center;margin:0;border-radius:17px
-}
-:where(html:not([data-fit~="q20"])) .learnJa #quiz.speaking .panel{
-
- grid-template-rows:minmax(var(--photo-floor),1fr) max-content max-content max-content
-}
-:where(html:not([data-fit~="q20"])) .learnJa #quiz:not(.speaking) .panel{
- grid-template-rows:minmax(clamp(86px,calc(.29 * var(--available-height)),160px),1fr) max-content max-content
-}
-/* On exceptionally short screens let the page scroll before shrinking the
-   text or the audio buttons. The photo gives up space first. */
-:where(html:not([data-fit~="q20"])) .learnJa #quiz.speaking,
-:where(html:not([data-fit~="q20"])) .learnJa #quiz:not(.speaking){
- grid-template-rows:auto auto auto minmax(min-content,1fr) auto
-}
-:where(html:not([data-fit~="q20"])) .learnJa #quiz.speaking:has(#quizPermissionHelp:not([hidden])){
- grid-template-rows:auto auto auto minmax(min-content,1fr) auto auto
-}
-:where(html[data-fit~="q20"]) .learnJa #quiz .panel #photo.photo{
- display:block;max-height:100%;max-width:100%;height:auto;object-fit:contain
-}
-:where(html[data-fit~="q20"]) .learnJa #quiz.speaking .panel{
- grid-template-rows:minmax(44px,1fr) max-content max-content max-content
-}
-:where(html[data-fit~="q20"]) .learnJa #quiz:not(.speaking) .panel{
- grid-template-rows:minmax(56px,1fr) max-content max-content
-}
-:where(html[data-fit~="q20"]) .learnJa #quiz.speaking .panel,
-:where(html[data-fit~="q20"]) .learnJa #quiz:not(.speaking) .panel{
- min-height:min-content
-}
 /* All pictures share a 3:2 viewport, even if the source is portrait.
    Choice buttons live in their own layer, outside the meaning row. */
 #quiz .panel .photoFrame{
-  grid-area:1/1;position:relative;display:grid;place-items:center;
-  align-self:stretch;justify-self:stretch;min-width:0;min-height:0;
-  grid-template: minmax(0,1fr) / minmax(0,1fr);
+  grid-area:1/1;position:relative;display:block;
+  width:100%;aspect-ratio:3 / 2;min-width:0;align-self:start;
   isolation:isolate;container-type:inline-size;
 }
-#quiz .panel .photoFrame::before{
-  content:"";display:block;width:100%;aspect-ratio:3/2;grid-area:1/1;pointer-events:none;
-}
 #quiz#quiz .panel .photoFrame #photo.photo{
-  position:absolute;inset:0;place-self:center;display:block;width:auto;height:auto;
-  max-width:100%;max-height:100%;margin:auto;object-fit:contain;
+  position:absolute;inset:0;display:block;width:100%;height:100%;
+  max-width:100%;max-height:none;margin:0;object-fit:cover;
   border-radius:17px;background:white;
+}
+#quiz#quiz .panel .photoFrame #photo.diagram{
+  object-fit:contain;background:var(--scene) center / 100% 100% no-repeat;
 }
 #quiz .photoFrame #senseDock{
   position:absolute;inset:auto 6px 7px;display:flex;justify-content:center;
@@ -390,14 +353,6 @@ body.b{max-width:var(--study-width);margin-inline:auto}
  border-radius:14px;background:#116447;color:white;box-shadow:0 3px 12px #164f392b;
  text-align:center;font-size:15px;line-height:1.45;font-weight:700;
 }
-/* Let the image scale before a short portrait viewport loses its controls. */
-:where(html:not([data-fit~="q20"])) .learnJa #quiz.speaking .panel{
- --photo-floor:68px;
-}
-:where(html[data-fit~="q9"]:not([data-fit~="q20"])) .learnJa #quiz.speaking:not(:has(#quizPermissionHelp:not([hidden]))){
- grid-template-rows:auto auto auto minmax(0,1fr) auto;
- min-height:525px
-}
 :where(html[data-fit~="q15"]:not([data-fit~="q20"])) body.b.learnJa:has(#quiz.speaking:not([hidden])){--head-space:6px;--foot-space:5px}
 :where(html[data-fit~="q15"]:not([data-fit~="q20"])) .learnJa #quiz.speaking #controlGrid{--row:42px;gap:5px}
 /* The pronunciation control has its own space in the title row, so a tap
@@ -432,19 +387,56 @@ body.b{max-width:var(--study-width);margin-inline:auto}
 #quiz.speaking #transcript.listening:not(.hasSpeech) .voiceBars i{
  animation:none;height:4px;opacity:.5
 }
+
+/* The card width is stable on phones when a page becomes scrollable. */
+@media (max-width:940px) {
+ html:has(#quiz:not([hidden])){scrollbar-width:none}
+ html:has(#quiz:not([hidden]))::-webkit-scrollbar{width:0;height:0}
+}
+
+/* Use the available card width for the photo in both modes. The page
+   can scroll vertically on compact phones while text and actions stay intact. */
+.learnJa #quiz#quiz{
+ height:auto;max-height:none;min-height:0
+}
+.learnJa #quiz#quiz .panel{
+ min-width:0;min-height:min-content;grid-template-rows:auto auto auto
+}
+.learnJa #quiz#quiz.speaking .panel{grid-template-rows:auto auto auto auto}
+html:not([data-fit~="q20"]) .learnJa #quiz#quiz{
+ grid-template-rows:auto auto auto auto auto;grid-auto-rows:auto
+}
+html:not([data-fit~="q20"]) .learnJa #quiz.speaking #controlGrid:has(#speechStatus[hidden]):has(#audioNotice[hidden]){
+ grid-template-rows:repeat(3,var(--row))
+}
+html[data-fit~="q20"] .learnJa #quiz#quiz{
+ grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);
+ grid-template-rows:auto auto auto minmax(min-content,1fr);align-items:start
+}
+/* Anchor both views to the same top edge, including after a rotation. */
+html body.b.learnJa:has(#quiz#quiz:not([hidden])){padding-top:max(10px,var(--safe-top,0px))}
+html body.b.learnJa main:has(#quiz#quiz:not([hidden])){padding-top:1px}
+html .learnJa #quiz#quiz{padding-top:6px}
+html[data-fit~="q10"] body.b.learnJa:has(#quiz#quiz:not([hidden])){padding-top:max(5px,var(--safe-top,0px))}
+html[data-fit~="q10"] .learnJa #quiz#quiz{padding-top:2px}
+html[data-fit~="q26"]:not([data-fit~="q20"]) .learnJa #quiz#quiz .panel{padding-block:5px;margin-bottom:5px}
+html[data-fit~="q20"] body.b.learnJa main:has(#quiz#quiz:not([hidden])){max-width:940px;padding:0 12px}
+html[data-fit~="q20"] .learnJa #quiz#quiz{padding-top:0}
+html[data-fit~="q20"] .learnJa #quiz#quiz .panel{margin-bottom:0;padding-inline:11px}
+html[data-fit~="q20"] .learnJa #quiz#quiz #controlGrid{align-self:center}
 </style></head><body class="b learnJa notranslate" translate="no"><div id="app"></div>
 <script>
 // Keep the Korean study window metrics for each orientation. In fullscreen
 // use the actual viewport, without replacing the window to restore on exit.
 const studySize=(()=>{
- const root=document.documentElement,refs=new Map(),rules=[[[["max-width",460]]],[[["min-width",760]]],[[["min-width",720]]],[[["max-width",365]]],[[["max-height",780]]],[[["max-height",690]]],[[["max-height",810]]],[[["max-height",710]]],[[["max-width",359]]],[[["max-height",740]]],[[["max-height",700]]],[[["max-width",345]]],[[["max-width",380]]],[[["max-height",820]]],[[["max-height",670]]],[[["max-height",619]]],[[["max-height",680]]],[[["max-height",610]]],[[["max-height",759]]],[[["max-height",730]]],[[["min-width",510],["max-height",605],["orientation","landscape"]]],[[["max-height",559],["max-width",509]],[["max-height",580],["max-width",345]],[["max-height",305]]],[[["max-height",529],["max-width",509]]],[[["min-width",510],["max-width",600],["max-height",605],["orientation","landscape"]]],[[["max-height",686]]],[[["max-height",555],["max-width",509]]]];
+ const root=document.documentElement,refs=new Map(),rules=[[[["max-width",460]]],[[["min-width",760]]],[[["min-width",720]]],[[["max-width",365]]],[[["max-height",780]]],[[["max-height",690]]],[[["max-height",810]]],[[["max-height",710]]],[[["max-width",359]]],[[["max-height",740]]],[[["max-height",700]]],[[["max-width",345]]],[[["max-width",380]]],[[["max-height",820]]],[[["max-height",670]]],[[["max-height",619]]],[[["max-height",680]]],[[["max-height",610]]],[[["max-height",759]]],[[["max-height",730]]],[[["min-width",510],["max-height",605],["orientation","landscape"]]],[[["max-height",559],["max-width",509]],[["max-height",580],["max-width",345]],[["max-height",305]]],[[["max-height",529],["max-width",509]]],[[["min-width",510],["max-width",600],["max-height",605],["orientation","landscape"]]],[[["max-height",686]]],[[["max-height",555],["max-width",509]]],[[["max-height",650]]]];
  const size={width:0,height:0,full:false};
  const fullMode=window.matchMedia?.('(display-mode: fullscreen)');
  const installed=window.matchMedia?.('(display-mode: standalone)');
  const touch=window.matchMedia?.('(pointer: coarse)');
  function sync(){
   const angle=Math.abs(window.orientation??window.screen?.orientation?.angle??0)%180;
-  const width=root.clientWidth||innerWidth,height=root.clientHeight||innerHeight;
+  const width=innerWidth||root.clientWidth,height=root.clientHeight||innerHeight;
   if(!width||!height)return;
   const full=!!(document.fullscreenElement||document.webkitFullscreenElement||
     fullMode?.matches||installed?.matches||navigator.standalone);
@@ -514,6 +506,15 @@ function cached(map,key,limit,create){
 }
 
 function packed(id){return document.getElementById(id)?.textContent||''}
+function setCardPhoto(card){
+ const photo=document.getElementById('photo');
+ photo.src=picture(card.img);
+ // Keep the complete chair and cat in the six taller position photos.
+ const chair=card.idx>=91&&card.idx<=96;
+ photo.classList.toggle('diagram',chair);
+ if(chair)photo.style.setProperty('--scene','url("'+photo.src+'")');
+ else photo.style.removeProperty('--scene');
+}
 function picture(id){
  return cached(mediaCache,id,8,()=>URL.createObjectURL(new Blob([unpackMedia(packed('pic-'+id))],{type:'image/webp'})))
 }
@@ -1700,7 +1701,7 @@ function preloadNext(){
  if(window.requestIdleCallback)window.requestIdleCallback(warm,{timeout:900});
  else setTimeout(warm,250)
 }
-function render(){earned=0;carry=null;keyboard.reset();$('practiceHeader').hidden=false;$('memoryTitle').hidden=mode!=='memory';$('speechTitle').hidden=mode!=='speech';$('quiz').classList.toggle('speaking',mode==='speech');screenGeneration++;stopRecognition();stopAudio();revealed=false;let c=queue[index];$('deckName').textContent=deck.name;$('round').textContent=L.round.replace('%',round);$('position').textContent=(index+1)+' / '+queue.length;$('missCount').hidden=false;updateMissCount();$('progress').max=queue.length;$('progress').setAttribute('aria-label',L.count.replace('%',queue.length));$('progress').value=index+1;$('photo').src=picture(c.img);preloadNext();$('answer').hidden=true;$('answer').querySelector('.forms')?.remove();$('skipSpeech').hidden=false;$('answerArea').hidden=true;$('reveal').hidden=mode==='speech';$('audioNotice').hidden=true;$('speechBox').hidden=mode!=='speech';$('memoryActions').hidden=false;failures=0;resetSpeechUI();
+function render(){earned=0;carry=null;keyboard.reset();$('practiceHeader').hidden=false;$('memoryTitle').hidden=mode!=='memory';$('speechTitle').hidden=mode!=='speech';$('quiz').classList.toggle('speaking',mode==='speech');screenGeneration++;stopRecognition();stopAudio();revealed=false;let c=queue[index];$('deckName').textContent=deck.name;$('round').textContent=L.round.replace('%',round);$('position').textContent=(index+1)+' / '+queue.length;$('missCount').hidden=false;updateMissCount();$('progress').max=queue.length;$('progress').setAttribute('aria-label',L.count.replace('%',queue.length));$('progress').value=index+1;setCardPhoto(c);preloadNext();$('answer').hidden=true;$('answer').querySelector('.forms')?.remove();$('skipSpeech').hidden=false;$('answerArea').hidden=true;$('reveal').hidden=mode==='speech';$('audioNotice').hidden=true;$('speechBox').hidden=mode!=='speech';$('memoryActions').hidden=false;failures=0;resetSpeechUI();
  $('answer').hidden=false;
  selectJaForm(0);
  if(mode==='speech'&&japanese[c.idx].length>1&&speechAPI())speechStatus(L.pairHelp);
@@ -2103,8 +2104,8 @@ function mount(lang,state=null,initialMode='memory'){
  const L=Object.fromEntries(Object.entries(translations).map(([k,v])=>[k,v[lang]]));
  const locale=locales[lang],same=lang===3;
  const DECKS=data.map((d,j)=>({...d,name:j<6?(j<3?L.verb:L.adj)+' '+(j%3?L.level.replace('%',j%3):L.basic):j===6?L.weather:L.where}));
- document.documentElement.lang=locale;document.title=L.jt+' · V9';
- document.getElementById('app').innerHTML=template.replace(/\{\{(\w+)\}\}/g,(_,k)=>k==='version'?'V9':k==='info'?L.info.replace('%',totalCards(DECKS)):k==='count'?L.topic:L[k]);
+ document.documentElement.lang=locale;document.title=L.jt+' · V10';
+ document.getElementById('app').innerHTML=template.replace(/\{\{(\w+)\}\}/g,(_,k)=>k==='version'?'V10':k==='info'?L.info.replace('%',totalCards(DECKS)):k==='count'?L.topic:L[k]);
  document.querySelectorAll('#quiz, #photo, #senseDock, #prompt, #answer, #answerArea, #transcript, #heard').forEach(el=>{
   el.setAttribute('translate','no');
   el.classList.add('notranslate');
